@@ -1,0 +1,44 @@
+{
+  "components": [
+    {
+      "id": "V1",
+      "type": "voltage_source",
+      "value": "5",
+      "terminals": {
+        "p": "N1",
+        "n": "0"
+      }
+    },
+    {
+      "id": "R1",
+      "type": "resistor",
+      "value": "1000",
+      "terminals": {
+        "p": "N1",
+        "n": "N2"
+      }
+    },
+    {
+      "id": "L1",
+      "type": "inductor",
+      "value": "0.001",
+      "terminals": {
+        "p": "N2",
+        "n": "N3"
+      }
+    },
+    {
+      "id": "C1",
+      "type": "capacitor",
+      "value": "0.000001",
+      "terminals": {
+        "p": "N3",
+        "n": "0"
+      }
+    }
+  ],
+  "output": {
+    "type": "voltage",
+    "node": "N3"
+  }
+}
